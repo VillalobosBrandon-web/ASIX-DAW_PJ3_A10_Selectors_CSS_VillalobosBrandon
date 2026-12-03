@@ -6,10 +6,20 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Selectors</title>
+
+    <!-- Añadir Google Fonts para cambiar el tipo de fuente. -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Enlace a Font Awesome para utilizar un icono. -->
+    <script src="https://kit.fontawesome.com/64a5f63673.js" crossorigin="anonymous"></script>
+
+    <!-- Enlazamos el archivo CSS -->
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
-    <h1>CSS Selectors</h1>
+    <!-- Título con el icono de Font Awesome -->
+    <h1><i class="fa-brands fa-css3"></i>CSS Selectors</h1>
     <p>A CSS selector selects the HTML element(s) you want to style.</p>
     <div class="selectors">
         <h2>CSS Selectors</h2>
@@ -17,11 +27,17 @@
         <p>We can divide CSS selectors into five categories:</p>
         <ul>
             <li>Simple selectors (select elements based on name, id, class)</li>
-            <li>Combinator selectors (select elements based on a specific relationship between them)</li>
-            <li>Pseudo-class selectors (select elements based on a certain state)
-            </li>
-            <li>Pseudo-elements selectors (select and style a part of an element)</li>
-            <li>Attribute selectors (select elements based on an attribute or attribute value)</li>
+            <!-- Enlace a combinator selectors -->
+            <li><a href="https://www.w3schools.com/css/css_combinators.asp">Combinator selectors</a> (select elements based on a specific relationship between them)</li>
+
+            <!-- Enlace a pseudo-class selectors -->
+            <li><a href="https://www.w3schools.com/css/css_pseudo_classes.asp">Pseudo-class selectors</a> (select elements based on a certain state)</li>
+
+            <!-- Enlace a pseudo-elements selectors -->
+            <li><a href="https://www.w3schools.com/css/css_pseudo_elements.asp">Pseudo-elements selectors</a> (select and style a part of an element)</li>
+
+            <!-- Enlace a attribute selectors -->
+            <li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp">Attribute selectors</a> (select elements based on an attribute or attribute value)</li>
         </ul>
     </div>
     <hr>
@@ -49,11 +65,56 @@
     <div id="gallery">
         <div>
             <h3>CSS Syntax</h3>
-            <img src="./resources/regla_css.jpg" alt="">
+            <img src="./resources/regla_css.png" alt="">
         </div>
         <div>
             <h3>All CSS Simple Selectors</h3>
-            <img src="./resources/selectors.png" alt="">
+           <table>
+        <tr>
+            <th>Selector</th>
+            <th>Example</th>
+            <th>Example description</th>
+        </tr>
+
+        <tr>
+            <td>#id</td>
+            <td>#firstname</td>
+            <td>Selects the element with id="firstname"</td>
+        </tr>
+
+        <tr>
+            <td>.class</td>
+            <td>.intro</td>
+            <td>Selects all elements with class="intro"</td>
+        </tr>
+
+
+        <!-- "&lt" Sirve para mostrar el símbolo menor que (<),se utiliza para mostrar este simbolo sin que lo detecte como una etiqueta -->
+        <!-- "&gt" Sirve para mostrar el símbolo mayor que (>), se utiliza para mostrar este símbolo sin que lo detecte como una etiqueta -->
+        <tr>
+            <td>element.class</td>
+            <td>p.intro</td>
+            <td>Selects only &lt;p&gt; elements with class="intro"</td>
+        </tr>
+
+        <tr>
+            <td>*</td>
+            <td>*</td>
+            <td>Selects all elements</td>
+        </tr>
+
+        <tr>
+            <td>element</td>
+            <td>p</td>
+            <td>Selects all &lt;p&gt; elements</td>
+        </tr>
+
+        <tr>
+            <td>element, element,...</td>
+            <td>div, p</td>
+            <td>Selects all &lt;div&gt; elements and all &lt;p&gt; elements</td>
+        </tr>
+    </table>
         </div>
     </div>
 <h1></h1>

@@ -1,0 +1,109 @@
+
+/* Regla 1. Utilizar el selector universal `*` para cambiar el tipo de fuente del documento. */
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Regla 2. El elemento `body` tendrá margen `0` y relleno de `20%` únicamente a la derecha y izquierda */
+body {
+    margin: 0;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+/* Regla 3. Los elementos `h1` estarán subrayados (`text-decoration: underline;`), de color `darkcyan` y alineados al centro. */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+
+/*     * Regla 4. Los elementos con clase `selector` tendrán color `lightcyan` */
+.selector {
+    color: lightcyan;
+}
+
+/* Regla 5. Los elementos con clase `selectors` tendrán un relleno de 5%, un `border: solid darkcyan 1px;` y esquinas redondeadas `border-radius` con valor de `5px`*/
+.selectors {
+    padding: 5%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* Regla 6. Los elementos con identificador (id) `universal` tendrán color `lightgoldenrodyellow*/
+#universal {
+    color: lightgoldenrodyellow;
+}
+
+/* Regla 7. Los elementos `h2` con clase `selector` y los elementos `h2` con identificador (id) `universal` tendrán color de fondo `darkcyan`, relleno de `1%` y esquinas redondeadas con valor de `5px` */
+h2.selector, h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+
+/* Regla 8. Los elementos `span` tendrán `font-weight: 900;` color de fondo negro y color de texto blanco */
+span {
+    font-weight: 900;
+    background-color: black;
+    color: white;
+}
+
+/* Regla 9. Los elementos `a` que sean hijos directos de algún `li` tendrán `text-decoration: none`. */
+li > a {
+    text-decoration: none;
+}
+
+/* Regla 10. Los elementos `h3` tendrán color de fondo `background-color: rgba(0, 139, 139, 0.529);`, relleno de `0.5px` y esquinas redondeadas con valor de `5px` */
+h3 {
+    background-color: rgba(0, 139, 139, 0.529);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+
+/*Regla 11. Los elementos `div` que sean descendientes de un elemento con id "gallery" tendrán un ancho `width` de `100%`*/
+#gallery div {
+    width: 100%;
+}
+
+/* Regla 12. Los elementos `img` tendrán un ancho `width` de `100%`, un `border: solid darkcyan 1px;` y esquinas redondeadas con valor de `5px` */
+img {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+
+/* Formato de la tabla para que se vea como en el pdf */
+
+/*  La tabla ocupa todo el ancho disponible, junta los bordes de las celdas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* El texto está alineado a la izquierda y tienen un borde gris */
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+/* Los encabezados tienen un tamaño de letra de 20 píxeles y un fondo blanco */
+th {
+    font-size: 20px;
+    background-color: white;
+}
+/* El contenido de las celdas tiene un tamaño de letra de 20 píxeles */
+td {
+    font-size: 20px;
+}
+
+/* Las filas 2, 4 y 6 de la tabla tienen un fondo gris */
+tr:nth-child(2) {
+    background-color: #e5e5e5;
+}
+tr:nth-child(4) {
+    background-color: #e5e5e5;
+}
+tr:nth-child(6) {
+    background-color: #e5e5e5;
+}
